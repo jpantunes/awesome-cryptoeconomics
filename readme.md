@@ -228,7 +228,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 1.  [A state-channels adventure with Counterfactual Rick](https://medium.com/spankchain/a-state-channels-adventure-with-counterfactual-rick-part-1-ce68e16252ea) by SpankChain (SFW!)
 
 ### Empirical Cryptoeconomics
-- [Efficiency of the Czech Cryptocurrency Market After MiCA (CC-RES-2026-01 v2.0)](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/) - Open CC BY 4.0 empirical study & reproducible CSV/XLSX 5-year Bitcoin TCO benchmark across 9 providers (13 fee tiers) and 202 active MiCA CASPs ([GitHub Dataset](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026), [Zenodo DOI](https://doi.org/10.5281/zenodo.25097217)).
+1.  [Czech Post-MiCA Market Study](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/) - Empirical 5-year BTC TCO & 202 MiCA CASPs dataset ([CSV](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026), [DOI](https://doi.org/10.5281/zenodo.25097217)).
 1.  [How manipulation-resistant are Prediction Markets?](https://blog.gnosis.pm/how-manipulation-resistant-are-prediction-markets-710e14033d62) How manipulation-resistant are Prediction Markets? Our Undertaking in Empirical Cryptoeconomics by Gnosis
 1.  [Empirical Cryptoeconomics](https://www.reddit.com/r/ethereum/comments/453sid/empirical_cryptoeconomics/) Vitalik Buterin's post on empirical cryptoeconomics
 1.  [Testing mechanism design with AI agents](https://incentivai.co/) Tool for Smart Contract testing with [concept paper](https://incentivai.co/incentivai_concept_paper_10032018.pdf) and [intro](https://medium.com/incentivai/introducing-incentivai-41ce8ba87152)
